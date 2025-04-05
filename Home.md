@@ -2,6 +2,7 @@
 Cloak is a framework for generating Secure and Polymorphic Payloads.
 
 # Installation
+[Installation](https://github.com/HackLike-co/Cloak/wiki/Installation)
 
 # Features
 All of the following will be implemented by v1.0
