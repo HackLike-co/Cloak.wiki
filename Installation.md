@@ -1,8 +1,25 @@
-# Installation
+# Docker
 ## Clone the Cloak Repository
 ```
-git clone https://github.com/HavocFramework/Havoc.git
-cd Havoc
+git clone https://github.com/HackLike-co/Cloak.git
+cd Cloak
+```
+
+## Build Docker Image
+```
+sudo docker build . --tag cloak
+```
+
+## Run Docker Container
+```
+sudo docker run --publish 8080:8080 cloak
+```
+
+# Build From Source
+## Clone the Cloak Repository
+```
+git clone https://github.com/HackLike-co/Cloak.git
+cd Cloak
 ```
 
 ## Install Dependencies
